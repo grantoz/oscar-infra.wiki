@@ -1,4 +1,4 @@
-# H1 Heading Above Mermaid Graph
+# Does it Update Links, I Wonder?
 
 ```mermaid
   graph TD;
